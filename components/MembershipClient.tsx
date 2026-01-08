@@ -45,7 +45,7 @@ export default function MembershipClient({ tiers, userPoints, userTier, userEmai
     const supportLinks = [
         { label: t.footer.messenger, icon: '💬', href: '#' },
         { label: 'Whatsapp', icon: '📱', href: 'https://wa.me/6281234567890' },
-        { label: t.footer.email, icon: '✉️', href: 'mailto:support@unipin.com' },
+        { label: t.footer.email, icon: '✉️', href: 'mailto:support@Noxans.com' },
         { label: t.footer.faq, icon: '❓', href: '#faq' },
         { label: t.footer.feedback, icon: '📝', href: '#feedback' },
     ]
@@ -78,7 +78,7 @@ export default function MembershipClient({ tiers, userPoints, userTier, userEmai
 
                             <div className="relative z-10">
                                 <div className="flex items-center gap-2 mb-4">
-                                    <span className="text-xl font-bold text-white">UniPin</span>
+                                    <span className="text-xl font-bold text-white">Noxans</span>
                                 </div>
 
                                 <div className="flex items-baseline gap-2 mb-2">
@@ -92,7 +92,7 @@ export default function MembershipClient({ tiers, userPoints, userTier, userEmai
 
                                 <div className="flex items-center justify-between">
                                     <div className="text-sm text-white/80">
-                                        {session?.user?.email || userEmail || 'guest@unipin.com'}
+                                        {session?.user?.email || userEmail || 'guest@Noxans.com'}
                                     </div>
                                     <div
                                         className="flex items-center gap-2 px-4 py-2 rounded-lg"

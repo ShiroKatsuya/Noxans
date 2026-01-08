@@ -41,7 +41,7 @@ export default function Navbar() {
 
     return (
         <nav className="sticky top-0 z-50" style={{ background: '#0b111e' }}>
-            {/* Top Banner - UniPin Style */}
+            {/* Top Banner - Noxans Style */}
             <div
                 className="text-center py-2 text-xs font-medium tracking-wide"
                 style={{ background: '#0d1520', color: '#94a3b8', borderBottom: '1px solid #1c2836' }}
@@ -81,10 +81,10 @@ export default function Navbar() {
             {/* Main Navbar */}
             <div className="container mx-auto px-4 py-3" style={{ borderBottom: '1px solid #1c2836' }}>
                 <div className="flex items-center justify-between gap-4">
-                    {/* Logo - UniPin Style */}
+                    {/* Logo - Noxans Style */}
                     <Link href="/" className="flex items-center gap-0.5 text-2xl font-bold shrink-0">
-                        <span style={{ color: '#ff7f00' }}>Uni</span>
-                        <span className="text-white">Pin</span>
+                        <span style={{ color: '#ff7f00' }}>Noxan</span>
+                        <span className="text-white">s</span>
                         <span style={{ color: '#ff7f00' }}>̇</span>
                     </Link>
 
@@ -150,7 +150,7 @@ export default function Navbar() {
                         ))}
                     </div>
 
-                    {/* Search Bar - UniPin Style */}
+                    {/* Search Bar - Noxans Style */}
                     <div className="hidden md:flex flex-1 max-w-md items-center">
                         <div
                             className="flex items-center w-full rounded-lg px-4 py-2.5 transition-all duration-200 focus-within:ring-2 focus-within:ring-orange-500/30"

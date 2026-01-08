@@ -9,9 +9,9 @@ export default function Footer() {
     const productLinks = [
         { label: t.footer.game, href: '/games' },
         { label: t.footer.voucher, href: '/games?category=Voucher' },
-        { label: t.nav.seaca, href: '/others#seaca', external: true },
+        // { label: t.nav.seaca, href: '/others#seaca', external: true },
         { label: t.footer.paymentChannels, href: '#payment-channels' },
-        { label: 'UP Station Media', href: '#upstation', external: true },
+        // { label: 'UP Station Media', href: '#upstation', external: true },
     ]
 
     const infoLinks = [
@@ -23,34 +23,32 @@ export default function Footer() {
 
     const corporateLinks = [
         { label: t.footer.partnership, href: '/others#kemitraan' },
-        { label: t.footer.affiliates, href: '#affiliates', external: true },
-        { label: t.footer.careers, href: '#careers', external: true },
+        // { label: t.footer.affiliates, href: '#affiliates', external: true },
+        // { label: t.footer.careers, href: '#careers', external: true },
     ]
 
     const socialLinks = [
-        { icon: 'facebook', href: 'https://facebook.com/uniloginpin', label: 'Facebook' },
-        { icon: 'twitter', href: 'https://twitter.com/uniloginpin', label: 'Twitter' },
-        { icon: 'instagram', href: 'https://instagram.com/unipin_id', label: 'Instagram' },
-        { icon: 'youtube', href: 'https://youtube.com/unipinvideo', label: 'YouTube' },
-        { icon: 'tiktok', href: 'https://tiktok.com/@unipin_id', label: 'TikTok' },
+        { icon: 'facebook', href: 'https://web.facebook.com/profile.php?id=100009199241532', label: 'Facebook' },
+        { icon: 'twitter', href: '#', label: 'Twitter' },
+        { icon: 'instagram', href: '#', label: 'Instagram' },
+        { icon: 'youtube', href: 'https://www.youtube.com/channel/UC2DOoeuVuD1UgRJN5pzXaIw', label: 'YouTube' },
+        { icon: 'tiktok', href: 'https://www.tiktok.com/@thenoxans', label: 'TikTok' },
     ]
 
     const paymentMethods = [
-        'GoPay', 'OVO', 'DANA', 'ShopeePay', 'LinkAja',
-        'BCA', 'Mandiri', 'BNI', 'BRI', 'CIMB',
-        'Alfamart', 'Indomaret', 'QRIS'
+        'Paypal', 'Credit Card', 'Google Play'
     ]
 
     return (
         <footer style={{ background: '#0a0f18', borderTop: '1px solid #1c2836' }}>
-            {/* Customer Support Section - UniPin Style */}
+            {/* Customer Support Section - Noxans Style */}
             <div className="container mx-auto px-4 py-10">
                 <h3 className="text-lg font-bold text-white mb-6 text-center">{t.footer.customerSupport}</h3>
 
                 <div className="grid grid-cols-2 md:grid-cols-5 gap-3 max-w-4xl mx-auto mb-12">
                     {/* Messenger */}
                     <a
-                        href="https://m.me/UniPin"
+                        href="https://m.me/Noxans"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg transition-all duration-200 hover:scale-105"
@@ -78,7 +76,7 @@ export default function Footer() {
 
                     {/* Email */}
                     <a
-                        href="mailto:support@unipin.com"
+                        href="mailto:support@Noxans.com"
                         className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg transition-all duration-200 hover:scale-105"
                         style={{ background: '#1c2836', color: 'white', border: '1px solid #2d3a4a' }}
                     >
@@ -90,7 +88,7 @@ export default function Footer() {
 
                     {/* FAQ */}
                     <a
-                        href="https://support.unipin.com/hc/en-us/categories/360001650912-Indonesia"
+                        href="https://support.Noxans.com/hc/en-us/categories/360001650912-Indonesia"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg transition-all duration-200 hover:scale-105"
@@ -122,8 +120,8 @@ export default function Footer() {
                     {/* Logo & Description */}
                     <div className="lg:col-span-2">
                         <Link href="/" className="flex items-center gap-0.5 text-2xl font-bold mb-4">
-                            <span style={{ color: '#ff7f00' }}>Uni</span>
-                            <span className="text-white">Pin</span>
+                            <span style={{ color: '#ff7f00' }}>Noxan</span>
+                            <span className="text-white">s</span>
                         </Link>
                         <p className="text-sm mb-6 leading-relaxed" style={{ color: '#64748b' }}>
                             {t.footer.description}
@@ -165,24 +163,14 @@ export default function Footer() {
                         {/* Contact Numbers */}
                         <div className="mt-6 space-y-2">
                             <a
-                                href="https://wa.me/6285311111010"
+                                href="https://wa.me/62895806770203"
                                 className="flex items-center gap-2 text-sm hover:text-white transition"
                                 style={{ color: '#64748b' }}
                             >
                                 <svg className="w-4 h-4" fill="#25d366" viewBox="0 0 24 24">
                                     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
                                 </svg>
-                                0853-1111-1010
-                            </a>
-                            <a
-                                href="https://wa.me/628111889588"
-                                className="flex items-center gap-2 text-sm hover:text-white transition"
-                                style={{ color: '#64748b' }}
-                            >
-                                <svg className="w-4 h-4" fill="#25d366" viewBox="0 0 24 24">
-                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                                </svg>
-                                +62 811-1889-588
+                                Noxans
                             </a>
                         </div>
                     </div>

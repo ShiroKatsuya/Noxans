@@ -133,7 +133,7 @@ export default function RewardsClient({
                                         className="p-6 text-center"
                                         style={{ background: 'linear-gradient(135deg, #1c2836 0%, #0b1622 100%)' }}
                                     >
-                                        <div className="text-xs font-bold mb-2" style={{ color: '#ff9000' }}>UniPin</div>
+                                        <div className="text-xs font-bold mb-2" style={{ color: '#ff9000' }}>Noxans</div>
                                         <div className="text-xs mb-4" style={{ color: '#94a3b8' }}>{t.rewards.creditsLabel}</div>
                                         <div
                                             className="text-2xl font-bold py-2 px-4 rounded group-hover:scale-105 transition"

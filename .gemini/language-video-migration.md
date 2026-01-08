@@ -36,7 +36,7 @@ This update adds language-aware video filtering to "My Promotions and Recommenda
 
 ### Step 2: Apply Database Migration
 ```powershell
-cd C:\unipin
+cd C:\Noxans
 npx prisma db push
 ```
 

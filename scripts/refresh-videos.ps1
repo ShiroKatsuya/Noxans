@@ -1,5 +1,5 @@
 # Navigate to project directory
-Set-Location "C:\unipin"
+Set-Location "C:\Noxans"
 
 # Run prisma seed to refresh YouTube videos
 Write-Host "Refreshing YouTube gaming videos..." -ForegroundColor Green

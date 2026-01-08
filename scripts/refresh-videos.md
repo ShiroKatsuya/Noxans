@@ -8,7 +8,7 @@ Create a scheduled task to run this daily:
 
 ```powershell
 # Navigate to project directory
-cd C:\unipin
+cd C:\Noxans
 
 # Run the seed command
 npx prisma db seed
@@ -18,11 +18,11 @@ npx prisma db seed
 
 1. Open Task Scheduler
 2. Create Basic Task
-3. Name: "UniPin YouTube Refresh"
+3. Name: "Noxans YouTube Refresh"
 4. Trigger: Daily (choose time, e.g., 3:00 AM)
 5. Action: Start a program
    - Program: `powershell.exe`
-   - Arguments: `-ExecutionPolicy Bypass -File C:\unipin\scripts\refresh-videos.ps1`
+   - Arguments: `-ExecutionPolicy Bypass -File C:\Noxans\scripts\refresh-videos.ps1`
 6. Save the task
 
 ## For Linux/Mac (Cron)
@@ -31,7 +31,7 @@ Add to crontab (`crontab -e`):
 
 ```bash
 # Run daily at 3:00 AM
-0 3 * * * cd /path/to/unipin && npx prisma db seed
+0 3 * * * cd /path/to/Noxans && npx prisma db seed
 ```
 
 ## Manual Refresh

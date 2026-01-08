@@ -10,7 +10,7 @@ import { LanguageProvider } from "../lib/LanguageContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "UniPin - Top Up Game Online Terpercaya",
+  title: "Noxans - Top Up Game Online Terpercaya",
   description: "Platform top-up game terpercaya dengan berbagai metode pembayaran. Isi ulang game favorit kamu dengan cepat dan aman.",
 };
 

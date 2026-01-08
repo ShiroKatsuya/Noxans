@@ -96,7 +96,7 @@ export default async function PromoDetailPage({ params }: { params: Promise<{ id
                                 className="px-3 py-1 rounded-full text-sm font-bold"
                                 style={{ background: '#ff9000', color: 'white' }}
                             >
-                                UniPin
+                                Noxans
                             </span>
                             {promo.game && (
                                 <span
@@ -135,14 +135,14 @@ export default async function PromoDetailPage({ params }: { params: Promise<{ id
                             style={{ color: '#cbd5e1' }}
                         >
                             <p className="text-lg leading-relaxed whitespace-pre-line">
-                                {promo.description || `Dapatkan promo spesial dari UniPin! Nikmati berbagai keuntungan menarik untuk game favorit kamu. Promo ini berlaku untuk waktu terbatas, jadi pastikan kamu tidak ketinggalan kesempatan ini.
+                                {promo.description || `Dapatkan promo spesial dari Noxans! Nikmati berbagai keuntungan menarik untuk game favorit kamu. Promo ini berlaku untuk waktu terbatas, jadi pastikan kamu tidak ketinggalan kesempatan ini.
 
-Segera top up game favorit kamu di UniPin dan dapatkan bonus eksklusif!
+Segera top up game favorit kamu di Noxans dan dapatkan bonus eksklusif!
 
 Syarat dan Ketentuan:
 • Promo berlaku selama periode yang ditentukan
 • Tidak dapat digabungkan dengan promo lainnya
-• Keputusan UniPin bersifat final`}
+• Keputusan Noxans bersifat final`}
                             </p>
                         </div>
 

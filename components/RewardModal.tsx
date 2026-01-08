@@ -39,7 +39,7 @@ export default function RewardModal({ reward, userPoints, isOpen, onClose, onSuc
 
     // Format reward name with currency if applicable
     const displayName = (reward.category === 'credits' && reward.creditAmount)
-        ? `UniPin Credits ${formatCurrency(parseInt(reward.creditAmount.replace(/\./g, '')))}`
+        ? `Noxans Credits ${formatCurrency(parseInt(reward.creditAmount.replace(/\./g, '')))}`
         : reward.name
 
     const handleRedeem = async () => {

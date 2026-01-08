@@ -25,10 +25,10 @@ export default function ReferralPage() {
 
     // Generate referral code from first part of email
     const referralCode = session.user?.email
-        ? `UNIPIN${session.user.email.split('@')[0].toUpperCase().slice(0, 6)}`
-        : 'UNIPIN000'
+        ? `Noxans${session.user.email.split('@')[0].toUpperCase().slice(0, 6)}`
+        : 'Noxans000'
 
-    const referralLink = `https://unipin.com/join?ref=${referralCode}`
+    const referralLink = `https://Noxans.com/join?ref=${referralCode}`
 
     const copyToClipboard = async (text: string) => {
         try {
@@ -132,7 +132,7 @@ export default function ReferralPage() {
                     <h3 className="font-bold text-white mb-4">{t.membership.referral.shareVia}</h3>
                     <div className="flex flex-wrap gap-3">
                         <a
-                            href={`https://wa.me/?text=Yuk%20top%20up%20game%20di%20UniPin!%20Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!%20${referralLink}`}
+                            href={`https://wa.me/?text=Yuk%20top%20up%20game%20di%20Noxans!%20Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!%20${referralLink}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-2 px-4 py-2 rounded-lg transition hover:opacity-80"
@@ -156,7 +156,7 @@ export default function ReferralPage() {
                             Facebook
                         </a>
                         <a
-                            href={`https://twitter.com/intent/tweet?text=Yuk%20top%20up%20game%20di%20UniPin!%20Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!&url=${encodeURIComponent(referralLink)}`}
+                            href={`https://twitter.com/intent/tweet?text=Yuk%20top%20up%20game%20di%20Noxans!%20Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!&url=${encodeURIComponent(referralLink)}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-2 px-4 py-2 rounded-lg transition hover:opacity-80"
@@ -168,7 +168,7 @@ export default function ReferralPage() {
                             Twitter
                         </a>
                         <a
-                            href={`mailto:?subject=Yuk%20top%20up%20di%20UniPin!&body=Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!%20${referralLink}`}
+                            href={`mailto:?subject=Yuk%20top%20up%20di%20Noxans!&body=Gunakan%20kode%20referral%20${referralCode}%20untuk%20dapat%20bonus!%20${referralLink}`}
                             className="flex items-center gap-2 px-4 py-2 rounded-lg transition hover:opacity-80"
                             style={{ background: '#64748b', color: 'white' }}
                         >

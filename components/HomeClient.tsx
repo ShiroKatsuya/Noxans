@@ -49,7 +49,7 @@ export default function HomeClient({
         { label: 'Promo', href: '/promo', icon: '🎉', description: 'Promo & diskon menarik' },
         { label: 'Rewards', href: '/rewards', icon: '🎁', description: 'Tukar poin jadi hadiah' },
         { label: 'Membership', href: '/membership', icon: '👑', description: 'Keuntungan member' },
-        { label: 'Kemitraan', href: '/others', icon: '🤝', description: 'Jadi partner UniPin' },
+        { label: 'Kemitraan', href: '/others', icon: '🤝', description: 'Jadi partner Noxans' },
     ]
 
     const filteredPromos = latestPromos
@@ -58,10 +58,10 @@ export default function HomeClient({
 
     return (
         <div style={{ background: '#0b111e' }}>
-            {/* Hero Banner Carousel - UniPin Style */}
+            {/* Hero Banner Carousel - Noxans Style */}
             <HeroCarousel />
 
-            {/* Game Populer Section - UniPin Style Large Cards */}
+            {/* Game Populer Section - Noxans Style Large Cards */}
             <section id="games" className="container mx-auto px-4 py-8">
                 <h2 className="text-xl md:text-2xl font-bold text-white mb-6">{t.home.popularGames}</h2>
 
@@ -476,7 +476,7 @@ export default function HomeClient({
                 </section>
             )}
 
-            {/* UniPin Gaming Channel Section */}
+            {/* Noxans Gaming Channel Section */}
             <section className="container mx-auto px-4 py-8">
                 <div className="flex items-center justify-between mb-6">
                     <h2 className="text-xl md:text-2xl font-bold text-white">{t.home.channelTitle}</h2>

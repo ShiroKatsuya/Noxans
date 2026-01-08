@@ -23,7 +23,7 @@ async function main() {
     }
     console.log('✅ Categories seeded')
 
-    // Seed Products (25+ games like Unipin)
+    // Seed Products (25+ games like Noxans)
     const products = [
         // Mobile Legends
         {
@@ -32,7 +32,7 @@ async function main() {
             developer: 'Moonton',
             categoryType: 'Games',
             image: '/images/games/mobile-legends.png',
-            description: 'Top up Mobile Legends Diamond dengan harga termurah dan proses tercepat di UniPin!',
+            description: 'Top up Mobile Legends Diamond dengan harga termurah dan proses tercepat di Noxans!',
             isPopular: true,
             isFeatured: true,
             userInputType: 'game_id_zone_id',
@@ -59,7 +59,7 @@ async function main() {
             developer: 'Garena',
             categoryType: 'Games',
             image: '/images/games/free-fire.jpg',
-            description: 'Top up Free Fire Diamond dengan mudah dan cepat hanya di UniPin!',
+            description: 'Top up Free Fire Diamond dengan mudah dan cepat hanya di Noxans!',
             isPopular: true,
             isFeatured: true,
             userInputType: 'game_id',
@@ -1107,7 +1107,7 @@ async function main() {
 
     // Seed Rewards
     const rewards = [
-        // UniPin Credits
+        // Noxans Credits
         { name: 'UC 10,000', category: 'credits', points: 3000, creditAmount: '10.000', image: '💎' },
         { name: 'UC 20,000', category: 'credits', points: 6000, creditAmount: '20.000', image: '💎' },
         { name: 'UC 50,000', category: 'credits', points: 15000, creditAmount: '50.000', image: '💎' },
@@ -1115,20 +1115,20 @@ async function main() {
         { name: 'UC 300,000', category: 'credits', points: 90000, creditAmount: '300.000', image: '💎' },
         { name: 'UC 500,000', category: 'credits', points: 150000, creditAmount: '500.000', image: '💎' },
         // Apparel
-        { name: 'Jaket Varsity Bigerton x UniPin Ladies Series', category: 'apparel', points: 15000, discount: '10%', image: '🧥' },
-        { name: 'Sweater UniPin x Loony Beat Game Cream', category: 'apparel', points: 12000, image: '👕' },
-        { name: 'Sweater UniPin x Loony Unity in Diversity Maroon', category: 'apparel', points: 12000, image: '👕' },
-        { name: 'Sweater UniPin x Loony We Are Equal', category: 'apparel', points: 12000, image: '👕' },
-        { name: 'T-Shirt UniPin Esports Edition', category: 'apparel', points: 8000, image: '👕' },
+        { name: 'Jaket Varsity Bigerton x Noxans Ladies Series', category: 'apparel', points: 15000, discount: '10%', image: '🧥' },
+        { name: 'Sweater Noxans x Loony Beat Game Cream', category: 'apparel', points: 12000, image: '👕' },
+        { name: 'Sweater Noxans x Loony Unity in Diversity Maroon', category: 'apparel', points: 12000, image: '👕' },
+        { name: 'Sweater Noxans x Loony We Are Equal', category: 'apparel', points: 12000, image: '👕' },
+        { name: 'T-Shirt Noxans Esports Edition', category: 'apparel', points: 8000, image: '👕' },
         // Voucher
         { name: 'Voucher IBACKS', category: 'voucher', points: 5000, image: '🎫' },
         { name: 'Voucher GoPay 50K', category: 'voucher', points: 16000, image: '🎫' },
         { name: 'Voucher OVO 50K', category: 'voucher', points: 16000, image: '🎫' },
         { name: 'Voucher DANA 50K', category: 'voucher', points: 16000, image: '🎫' },
         // Gear
-        { name: 'Gaming Mouse Pad UniPin Edition', category: 'gear', points: 5000, image: '🖱️' },
+        { name: 'Gaming Mouse Pad Noxans Edition', category: 'gear', points: 5000, image: '🖱️' },
         { name: 'Gaming Headset Stand', category: 'gear', points: 10000, image: '🎧' },
-        { name: 'UniPin Tumbler', category: 'gear', points: 3000, image: '🥤' },
+        { name: 'Noxans Tumbler', category: 'gear', points: 3000, image: '🥤' },
     ]
 
     for (const reward of rewards) {

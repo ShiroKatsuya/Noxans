@@ -18,7 +18,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
     // Load saved language from local storage on mount
     useEffect(() => {
-        const saved = localStorage.getItem('unipin-language') as Language
+        const saved = localStorage.getItem('Noxans-language') as Language
         if (saved && (saved === 'id' || saved === 'en')) {
             setLanguage(saved)
         }
@@ -26,7 +26,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
     const handleSetLanguage = (lang: Language) => {
         setLanguage(lang)
-        localStorage.setItem('unipin-language', lang)
+        localStorage.setItem('Noxans-language', lang)
     }
 
     // Currency formatting functions

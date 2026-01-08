@@ -1,4 +1,4 @@
-# Top-up Game (Unipin Clone)
+# Top-up Game (Noxans Clone)
 
 A Next.js web application for game top-ups with Google Authentication, simulated checkout, and admin dashboard.
 

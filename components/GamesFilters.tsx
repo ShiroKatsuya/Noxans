@@ -94,7 +94,7 @@ export default function GamesFilters({ categories, currentCategory, currentSearc
                         </svg>
                         <input
                             type="text"
-                            placeholder="Cari di UniPin"
+                            placeholder="Cari di Noxans"
                             value={search}
                             onChange={(e) => setSearch(e.target.value)}
                             className="bg-transparent outline-none text-sm text-white placeholder-gray-500 w-40"

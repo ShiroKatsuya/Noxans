@@ -29,8 +29,8 @@ export default function RegistrationModal({ type, isOpen, onClose }: Registratio
     }
 
     const descriptions = {
-        kemitraan: 'Bergabunglah menjadi partner resmi UniPin dan dapatkan berbagai keuntungan eksklusif.',
-        reseller: 'Mulai bisnis top-up game dengan menjadi reseller UniPin. Modal kecil, untung besar!'
+        kemitraan: 'Bergabunglah menjadi partner resmi Noxans dan dapatkan berbagai keuntungan eksklusif.',
+        reseller: 'Mulai bisnis top-up game dengan menjadi reseller Noxans. Modal kecil, untung besar!'
     }
 
     const handleSubmit = async (e: React.FormEvent) => {
