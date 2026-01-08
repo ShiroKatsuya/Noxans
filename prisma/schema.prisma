@@ -43,9 +43,22 @@ model User {
   email         String?   @unique
   emailVerified DateTime?
   image         String?
+  rewardPoints  Int       @default(0)
+  memberTier    String    @default("Casual")
   accounts      Account[]
   sessions      Session[]
   orders        Order[]
+  pointHistory  PointHistory[]
+}
+
+model PointHistory {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amount      Int
+  type        String   // EARN, REDEEM
+  description String
+  createdAt   DateTime @default(now())
 }
 
 model VerificationToken {
@@ -56,15 +69,30 @@ model VerificationToken {
   @@unique([identifier, token])
 }
 
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  icon     String?
+  products Product[]
+}
+
 model Product {
-  id            String @id @default(cuid())
-  slug          String @unique
+  id            String    @id @default(cuid())
+  slug          String    @unique
   name          String
   developer     String
-  category      String
+  categoryId    String?
+  category      Category? @relation(fields: [categoryId], references: [id])
+  categoryType  String    @default("Games") // Games, Voucher, Flash Top-Up, Game Lokal
   image         String
   description   String?
-  denominations String // JSON string
+  denominations String    // JSON string
+  isPopular     Boolean   @default(false)
+  isFeatured    Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  userInputType String    @default("game_id_zone_id") // game_id_zone_id, game_id, email, phone
+  gamePlatform  String?   // Mobile, Desktop, Cross, Console
 }
 
 model Order {
@@ -81,4 +109,44 @@ model Order {
   
   user          User?    @relation(fields: [userId], references: [id])
   userId        String?
+}
+
+model Promo {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  image       String
+  category    String   // GAMING, ACARA, ESPORTS
+  game        String?
+  language    String   @default("id") // 'id' for Indonesian, 'en' for English
+  startDate   DateTime @default(now())
+  endDate     DateTime?
+  isActive    Boolean  @default(true)
+  link        String?
+  createdAt   DateTime @default(now())
+}
+
+model Reward {
+  id          String  @id @default(cuid())
+  name        String
+  description String?
+  image       String?
+  category    String  // credits, apparel, voucher, gear
+  points      Int
+  price       Float?
+  discount    String?
+  stock       Int     @default(100)
+  isActive    Boolean @default(true)
+  creditAmount String? // for credit type rewards
+}
+
+model MembershipTier {
+  id          String @id @default(cuid())
+  name        String @unique
+  icon        String
+  minPoints   Int
+  maxPoints   Int?
+  color       String
+  benefits    String // JSON string
+  sortOrder   Int    @default(0)
 }
